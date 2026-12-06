@@ -18,7 +18,7 @@ The objective was to recover plaintext without knowledge of the encryption key b
 
 ## Dependencies
 
-The implementation relies on an external oracle executable (`oracle.o`) provided in the original academic lab environment. This executable is not included in the repository.
+The implementation relies on an external oracle executable (`oracle.o`) provided in the original virtual environment. This executable is not included in the repository.
 
 ## Educational purpose
 
